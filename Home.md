@@ -1,2 +1,2 @@
-[Planejamento inicial do Software](https://github.com/user-attachments/files/25269509/Projeto.Integrador.1.pdf)
-[Briefing](https://drive.google.com/file/d/1eGH5mTJeD7qtwci1qdiHWb_R78HWuCsz/view?usp=drive_link)
+##[Planejamento inicial do Software](https://github.com/user-attachments/files/25269509/Projeto.Integrador.1.pdf)
+##[Briefing](https://drive.google.com/file/d/1eGH5mTJeD7qtwci1qdiHWb_R78HWuCsz/view?usp=drive_link)
